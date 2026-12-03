@@ -186,12 +186,11 @@
    * [Ascii Art](https://editor.p5js.org/jinsung/sketches/EOUDJMDbn)
    * [Pixel Animation](https://editor.p5js.org/jinsung/sketches/tdGXQhDob)
 
-### Week 11 -- Physics
+### Week 11 -- An Evening With Lauren Hom
+
+### Week 12 -- Physics
  * [Robert Hodgin](http://roberthodgin.com/)
  * [Robert Hodgin - Vimeo](https://vimeo.com/flight404/)
- * [Bodypose](https://docs.ml5js.org/#/reference/bodypose)
-   * [Webcam](https://editor.p5js.org/jinsung/sketches/DrVtRhw4R)
-   * [Webcam+Ascii](https://editor.p5js.org/jinsung/sketches/Dzsh-q9BA)
  * Vector
    * Vector vs Point
    * [Magnitude, Direction, Add, Subtract, Multiply and Divide](https://editor.p5js.org/jinsung/sketches/BJDUbJpa7)
@@ -200,23 +199,22 @@
    * [Multiple Forces](https://editor.p5js.org/jinsung/sketches/KM9Ksfhn1)
    * [Friction](https://editor.p5js.org/jinsung/sketches/9-jH3bINn)
    * [Vector in LLM](https://www.youtube.com/watch?v=wjZofJX0v4M&t=747s)
+   * [Angry Particle?](https://editor.p5js.org/jinsung/sketches/B1d8CSJyE)
  
-### Week 12 -- Pixels / Webcam
+### Week 13 -- Pixels / Webcam
  * [ml5](https://ml5js.org/)
  * [Bodypose](https://docs.ml5js.org/#/reference/bodypose)
- * [Angry Particle?](https://editor.p5js.org/jinsung/sketches/B1d8CSJyE)
+   * [Webcam](https://editor.p5js.org/jinsung/sketches/DrVtRhw4R)
+   * [Webcam+Ascii](https://editor.p5js.org/jinsung/sketches/Dzsh-q9BA)
  * [Particle System](https://editor.p5js.org/jinsung/sketches/Gn1YNnTkn)
  * [Particle System / Noise](https://editor.p5js.org/jinsung/sketches/4wONJkuBy)
  * [Particle System / Repulse](https://editor.p5js.org/jinsung/sketches/VX43gPQuD)
  * [Particle System / Pixel Data](https://editor.p5js.org/jinsung/sketches/h-D0R-3-H)
  
-### Week 13 -- 1:1
- * TBD
-
 ### Week 14 -- 1:1 
- * TBD
+ * https://docs.google.com/spreadsheets/d/109co5IZ4XpNphAc9je3iseR7Z9WNnnDYyn4woF9e30c/edit?gid=12172026#gid=12172026
 
-### Week 15 -- Final Project Presentation
+### Week 15 (12/22/2026) -- Final Project Presentation
 
 ## Students with Disabilities
 
