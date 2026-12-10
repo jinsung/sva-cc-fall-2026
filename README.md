@@ -197,7 +197,6 @@
    * [Force = Acceleration x Mass](https://editor.p5js.org/jinsung/sketches/K_1gJXsf_)
    * [Gravity](https://editor.p5js.org/jinsung/sketches/L7CliUcrQ)
    * [Multiple Forces](https://editor.p5js.org/jinsung/sketches/KM9Ksfhn1)
-   * [Friction](https://editor.p5js.org/jinsung/sketches/9-jH3bINn)
    * [Vector in LLM](https://www.youtube.com/watch?v=wjZofJX0v4M&t=747s)
    * [Angry Particle?](https://editor.p5js.org/jinsung/sketches/B1d8CSJyE)
  
@@ -206,6 +205,7 @@
  * [Bodypose](https://docs.ml5js.org/#/reference/bodypose)
    * [Webcam](https://editor.p5js.org/jinsung/sketches/DrVtRhw4R)
    * [Webcam+Ascii](https://editor.p5js.org/jinsung/sketches/Dzsh-q9BA)
+ * [Friction](https://editor.p5js.org/jinsung/sketches/9-jH3bINn)
  * [Particle System](https://editor.p5js.org/jinsung/sketches/Gn1YNnTkn)
  * [Particle System / Noise](https://editor.p5js.org/jinsung/sketches/4wONJkuBy)
  * [Particle System / Repulse](https://editor.p5js.org/jinsung/sketches/VX43gPQuD)
